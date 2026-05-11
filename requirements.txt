@@ -1,7 +1,18 @@
+# Dados & ML
 kagglehub[pandas-datasets]
 pandas
 numpy
 matplotlib
 seaborn
 scikit-learn
+
+# Notebooks
 ipykernel
+
+# Testes
+pytest
+
+# Documentação
+mkdocs
+mkdocs-material
+mkdocstrings[python]

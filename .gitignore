@@ -39,12 +39,25 @@ pyvenv.cfg
 checkpoint_*.ipynb
 out.ipynb
 
-# Data
-# Ignoramos arquivos de dados grandes, mantendo apenas a estrutura se desejado
+# Data – ignorar arquivos grandes, manter estrutura com .gitkeep
 data/raw/*
 !data/raw/.gitkeep
+data/interim/*
+!data/interim/.gitkeep
 data/processed/*
 !data/processed/.gitkeep
+
+# Modelos treinados
+models/*
+!models/.gitkeep
+
+# MkDocs build output
+site/
+
+# Testes
+.pytest_cache/
+htmlcov/
+.coverage
 
 # Environments / Secrets
 .env

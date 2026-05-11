@@ -1,0 +1,42 @@
+site_name: MeLi Data Challenge 2020
+site_description: Documentação do projeto de ML para o desafio de dados da Mercado Livre 2020.
+site_author: esped
+
+theme:
+  name: material
+  language: pt-BR
+  palette:
+    - scheme: default
+      primary: yellow
+      accent: deep orange
+      toggle:
+        icon: material/brightness-7
+        name: Modo escuro
+    - scheme: slate
+      primary: yellow
+      accent: deep orange
+      toggle:
+        icon: material/brightness-4
+        name: Modo claro
+
+nav:
+  - Início: index.md
+  - Referência da API: api/
+
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          paths: [src]
+          options:
+            show_source: true
+            heading_level: 2
+
+markdown_extensions:
+  - admonition
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.details
+  - toc:
+      permalink: true
